@@ -1,4 +1,4 @@
-LINE = "You called me cold and distant for centuries. I was just waiting for someone to look up and actually listen."
+LINE = "Ten thousand years of wishes, howls, and love songs — and not one of you asked how my night is going. In circles. It goes in circles."
 
 
 def validated_line() -> str:
